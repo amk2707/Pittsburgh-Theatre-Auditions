@@ -1,17 +1,7 @@
 {
-  "last_updated": "2026-11-29T19:36:23.451634+00:00",
-  "count": 13,
+  "last_updated": "2026-12-01T00:30:38.856711+00:00",
+  "count": 16,
   "auditions": [
-    {
-      "show": "Auditions",
-      "company": "Pittsburgh CLO",
-      "type": "musical",
-      "dates": "November 30, 2026, December 8, December 10",
-      "location": "Pittsburgh PA",
-      "details": "Join Our E-Club Buy Tickets Box Office & Ticket Information Group Tickets Student Matinees Frequently Asked Questions Visit Accessibility Bag Policy Child Policy Dining Directions and Parking Where to Stay Support Ways to Give Get Involved Advertise With Us In",
-      "url": "https://pittsburghclo.org/about/clo-auditions",
-      "source": "pittsburghclo.org"
-    },
     {
       "show": "PROFESSIONAL AUDITIONS",
       "company": "Pittsburgh Musical Theater",
@@ -70,6 +60,46 @@
       "location": "Pittsburgh, PA",
       "details": "Careers & Auditions",
       "url": "https://pbt.org/the-company/about/employment",
+      "source": "pbt.org"
+    },
+    {
+      "show": "View Casting",
+      "company": "Pittsburgh Ballet Theatre",
+      "type": "ballet",
+      "dates": "Check website for dates",
+      "location": "Pittsburgh, PA",
+      "details": "View Casting",
+      "url": "https://pbt.org/blog/the-nutcracker-2026-casting-announced",
+      "source": "pbt.org"
+    },
+    {
+      "show": "View Casting",
+      "company": "Pittsburgh Ballet Theatre",
+      "type": "ballet",
+      "dates": "Check website for dates",
+      "location": "Pittsburgh, PA",
+      "details": "View Casting",
+      "url": "https://pbt.org/wp-content/uploads/2026/11/Blog-Casting-12_4-@-11-am.pdf",
+      "source": "pbt.org"
+    },
+    {
+      "show": "View Casting",
+      "company": "Pittsburgh Ballet Theatre",
+      "type": "ballet",
+      "dates": "Check website for dates",
+      "location": "Pittsburgh, PA",
+      "details": "View Casting",
+      "url": "https://pbt.org/wp-content/uploads/2026/11/Blog-Casting-12_4-@-7-pm-12_19-@-2pm-12_23-@-7pm-12_26-@-2pm.pdf",
+      "source": "pbt.org"
+    },
+    {
+      "show": "View Casting",
+      "company": "Pittsburgh Ballet Theatre",
+      "type": "ballet",
+      "dates": "Check website for dates",
+      "location": "Pittsburgh, PA",
+      "details": "View Casting",
+      "url": "https://pbt.org/wp-content/uploads/2026/11/Blog-Casting-12_5@-2-pm.pdf",
       "source": "pbt.org"
     },
     {
