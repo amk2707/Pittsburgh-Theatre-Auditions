@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-01T00:30:38.856711+00:00",
-  "count": 16,
+  "last_updated": "2026-12-02T09:33:55.250456+00:00",
+  "count": 17,
   "auditions": [
+    {
+      "show": "Auditions",
+      "company": "Pittsburgh CLO",
+      "type": "musical",
+      "dates": "November 30, 2026, December 8, December 10",
+      "location": "Pittsburgh PA",
+      "details": "Join Our E-Club Buy Tickets Box Office & Ticket Information Group Tickets Student Matinees Frequently Asked Questions Visit Accessibility Bag Policy Child Policy Dining Directions and Parking Where to Stay Support Ways to Give Get Involved Advertise With Us In",
+      "url": "https://pittsburghclo.org/about/clo-auditions",
+      "source": "pittsburghclo.org"
+    },
     {
       "show": "PROFESSIONAL AUDITIONS",
       "company": "Pittsburgh Musical Theater",
